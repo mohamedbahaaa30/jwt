@@ -1,0 +1,6 @@
+@AuthACAPI_HostAddress = http://localhost:5008
+
+GET {{AuthACAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
